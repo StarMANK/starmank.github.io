@@ -18,13 +18,11 @@ Selamat datang di website saya! Ini adalah tempat saya menyimpan proyek, ide, da
 ### 🔭 **Monitoring OLT C320**
 > *Aplikasi Monitoring OLT ZTE seri C320.*
 - **Tech:** Python, Flask
-- [Lihat Code](#) | [Live Demo](#)
+- [Lihat Code](#https://github.com/StarMANK/webapp-c320)
 
 ---
 
 ## 🧊 Cool Things (My Interests)
-
-Selain coding, inilah beberapa hal keren yang sedang saya eksplorasi:
 | **🕹️ Gaming** | *Escape From Tarkov* | ⚔️ Grinding |
 | **🎹 Music** | Lo-Fi Beats Production | 🎧 Learning |
 | **📶 Networking** | Routers | ⚙️ Learning |
